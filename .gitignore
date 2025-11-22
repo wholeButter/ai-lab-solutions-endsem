@@ -1,0 +1,12 @@
+venv/
+*/venv/
+**/venv/
+
+.DS_Store
+Thumbs.db
+
+.Rhistory
+.RData
+
+__pycache__/
+*.pyc
